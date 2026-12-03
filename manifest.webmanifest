@@ -1,0 +1,11 @@
+{
+  "name": "Мамин помощник",
+  "short_name": "Рецепты",
+  "description": "Уютная кулинарная книга",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7f1",
+  "theme_color": "#fff7f1",
+  "lang": "ru",
+  "icons": []
+}
