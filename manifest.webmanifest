@@ -1,3 +1,4 @@
+
 {
   "id": "./",
   "name": "Мамин помощник",
@@ -10,6 +11,7 @@
   "background_color": "#fff7f1",
   "theme_color": "#fff7f1",
   "lang": "ru",
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "icons/icon-192.png",
