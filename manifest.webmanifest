@@ -8,8 +8,9 @@
   "scope": "/mamin-pomoshchnik/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#fffaf3",
-  "theme_color": "#fffaf3",
+  "background_color": "#fff7f1",
+  "theme_color": "#fff7f1",
+  "lang": "ru",
   "icons": [
     {
       "src": "/mamin-pomoshchnik/icons/icon-192.png",
